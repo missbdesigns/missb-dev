@@ -21,5 +21,5 @@ SEO & Performance Optimization
 WordPress | WooCommerce | Shopify | PHP | Liquid | JavaScript | HTML | CSS | MySQL
 
 ## Contact
-Upwork: (link)
+Upwork: https://www.upwork.com/freelancers/missbhavya
 Agency: Simplilogics
